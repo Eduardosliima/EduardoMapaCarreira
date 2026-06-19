@@ -1,0 +1,164 @@
+{
+"seo": {
+"title": "Eduardo Silva Lima | Mapa de Carreira em Tecnologia",
+"description": "Mapa de carreira de Eduardo Silva Lima, com objetivos profissionais, habilidades, idiomas e trajetória na área de tecnologia.",
+"author": "Eduardo Silva Lima",
+"canonicalUrl": "https://github.com/Eduardosliima"
+},
+
+"profile": {
+"name": "Eduardo Silva Lima",
+"headline": "Desenvolvedor Back-End em formação",
+"photo": "assets/images/Eduardo.jpeg",
+"photoAlt": "Foto profissional de Eduardo Silva Lima",
+"summary": "Sou apaixonado por tecnologia e desenvolvimento de software. Busco constantemente aprimorar minhas habilidades técnicas e profissionais para criar soluções eficientes e inovadoras. Meu objetivo é construir uma carreira sólida na área de tecnologia, evoluindo até me tornar Engenheiro de Software e contribuir para o desenvolvimento de sistemas que gerem impacto positivo para empresas e usuários.",
+"cvUrl": "assets/images/curriculo-eduardo.pdf"
+},
+
+"contacts": [
+{
+"label": "LinkedIn",
+"url": "https://www.linkedin.com/in/eduardoslima7"
+},
+{
+"label": "GitHub",
+"url": "https://github.com/Eduardosliima"
+}
+],
+
+"careerSteps": [
+{
+"title": "Desenvolvedor Back-End Júnior",
+"description": "Meu primeiro objetivo profissional é atuar como Desenvolvedor Back-End Júnior, participando da construção de APIs, integração com bancos de dados e desenvolvimento de aplicações escaláveis. Nessa etapa pretendo consolidar meus conhecimentos técnicos e adquirir experiência prática no mercado.",
+"softSkills": [
+"Comunicação",
+"Trabalho em equipe",
+"Proatividade",
+"Aprendizado contínuo"
+],
+"roadmap": [
+"C#",
+".NET",
+"SQL",
+"Git",
+"GitHub",
+"APIs REST",
+"Lógica de Programação"
+]
+},
+
+{
+  "title": "Desenvolvedor Back-End Pleno",
+  "description": "Após adquirir experiência profissional, pretendo atuar no desenvolvimento de aplicações robustas utilizando C#, bancos de dados e APIs. Nessa etapa busco aprofundar meus conhecimentos em arquitetura de sistemas, qualidade de código e boas práticas de desenvolvimento.",
+  "softSkills": [
+    "Pensamento analítico",
+    "Organização",
+    "Colaboração",
+    "Resolução de problemas"
+  ],
+  "roadmap": [
+    "C#",
+    ".NET",
+    "Entity Framework",
+    "SQL Server",
+    "APIs REST",
+    "Docker",
+    "Testes Automatizados"
+  ]
+},
+
+{
+  "title": "Engenheiro de Software",
+  "description": "Meu principal objetivo profissional é atuar como Engenheiro de Software, projetando arquiteturas escaláveis, tomando decisões técnicas estratégicas e contribuindo para o desenvolvimento de sistemas robustos, seguros e de alta qualidade.",
+  "softSkills": [
+    "Liderança",
+    "Tomada de decisão",
+    "Resolução de problemas complexos",
+    "Visão estratégica"
+  ],
+  "roadmap": [
+    "Arquitetura de Software",
+    "Design Patterns",
+    "System Design",
+    "Microsserviços",
+    "Cloud",
+    "DevOps",
+    "Arquitetura Distribuída"
+  ]
+}
+
+],
+
+"skillGroups": [
+{
+"title": "Competências Comportamentais",
+"skills": [
+{
+"name": "Comunicação",
+"level": 85
+},
+{
+"name": "Trabalho em equipe",
+"level": 90
+},
+{
+"name": "Organização",
+"level": 80
+},
+{
+"name": "Proatividade",
+"level": 88
+}
+]
+},
+
+{
+  "title": "Competências Técnicas",
+  "skills": [
+    {
+      "name": "C#",
+      "level": 85
+    },
+    {
+      "name": ".NET",
+      "level": 80
+    },
+    {
+      "name": "HTML e CSS",
+      "level": 80
+    },
+    {
+      "name": "JavaScript",
+      "level": 75
+    },
+    {
+      "name": "Banco de Dados",
+      "level": 75
+    }
+  ]
+}
+
+],
+
+"otherSkills": [
+"Git",
+"GitHub",
+"SQL Server",
+"Entity Framework",
+"Metodologias Ágeis",
+"Documentação",
+"Resolução de Problemas",
+"Trabalho em Equipe"
+],
+
+"languages": [
+{
+"name": "Português",
+"level": "Nativo"
+},
+{
+"name": "Inglês",
+"level": "Intermediário"
+}
+]
+}
